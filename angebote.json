@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-11-28T00:49:59.954678+01:00",
+  "aktualisiert": "2026-11-29T00:38:48.811692+01:00",
   "filialen": [
     {
       "markt": "Lidl",
@@ -18,50 +18,38 @@
       "url": "https://filiale.kaufland.de/service/filiale/steinheim-an-der-murr-2560.html",
       "angebote": [
         {
-          "produkt": "Ital./peruan.Tafeltrauben, hell",
+          "produkt": "Dtsch./ital. Tafeläpfel",
           "preis": 1.99,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00399543"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00399287"
         },
         {
-          "produkt": "Span. Orangen",
-          "preis": 4.99,
+          "produkt": "Marokk./span. Spitzpaprika, rot",
+          "preis": 1.79,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01352937"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00946350"
         },
         {
-          "produkt": "Marokk. Miniromatomaten",
-          "preis": 0.99,
+          "produkt": "Dtsch. Speisekartoffeln",
+          "preis": 1.89,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00379461"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01106370"
         },
         {
-          "produkt": "Ungar./poln. Gänsebrust",
-          "preis": 14.99,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=20877828"
-        },
-        {
-          "produkt": "GUSTAVO GUSTO Pizza",
+          "produkt": "K-PURLAND Hackfleisch gemischt",
           "preis": 3.33,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01252432"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00014246"
         },
         {
-          "produkt": "COPPENRATH & WIESE Cafeteria fein & sahnig",
-          "preis": 3.49,
+          "produkt": "FERDI FUCHS Mini-Würstchen",
+          "preis": 1.11,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00843324"
-        },
-        {
-          "produkt": "ESCAL King Prawns Provençal oder Natur",
-          "preis": 2.99,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00801142"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00137190"
         }
       ],
       "status": "abgerufen",
-      "anzahl": 7
+      "anzahl": 5
     }
   ]
 }
