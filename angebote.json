@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-06T00:40:51.132453+01:00",
+  "aktualisiert": "2026-12-07T00:41:48.163609+01:00",
   "filialen": [
     {
       "markt": "Lidl",
@@ -18,38 +18,20 @@
       "url": "https://filiale.kaufland.de/service/filiale/steinheim-an-der-murr-2560.html",
       "angebote": [
         {
-          "produkt": "Dtsch./ital. Tafeläpfel",
-          "preis": 1.99,
+          "produkt": "Span./ital. Broccoli",
+          "preis": 0.99,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00399287"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00370726"
         },
         {
-          "produkt": "Marokk./span. Spitzpaprika, rot",
+          "produkt": "K-CLASSIC Rohschinken-Würfel",
           "preis": 1.79,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00946350"
-        },
-        {
-          "produkt": "Dtsch. Speisekartoffeln",
-          "preis": 1.89,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01106370"
-        },
-        {
-          "produkt": "K-PURLAND Hackfleisch gemischt",
-          "preis": 3.33,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00014246"
-        },
-        {
-          "produkt": "FERDI FUCHS Mini-Würstchen",
-          "preis": 1.11,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00137190"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01016232"
         }
       ],
       "status": "abgerufen",
-      "anzahl": 5
+      "anzahl": 2
     }
   ]
 }
