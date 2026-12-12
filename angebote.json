@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-12T01:00:20.977739+01:00",
+  "aktualisiert": "2026-12-13T00:58:39.502221+01:00",
   "filialen": [
     {
       "markt": "Lidl",
@@ -18,20 +18,86 @@
       "url": "https://filiale.kaufland.de/service/filiale/steinheim-an-der-murr-2560.html",
       "angebote": [
         {
-          "produkt": "Span./ital. Broccoli",
-          "preis": 0.99,
+          "produkt": "Span. Clementinen XXL",
+          "preis": 3.99,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00370726"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00373027"
         },
         {
-          "produkt": "K-CLASSIC Rohschinken-Würfel",
+          "produkt": "Span. Orangen",
+          "preis": 1.99,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00372912"
+        },
+        {
+          "produkt": "Dtsch. Speisekartoffeln XXL",
+          "preis": 5.99,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00991599"
+        },
+        {
+          "produkt": "K-CLASSIC Wiener Würstchen",
+          "preis": 2.49,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00154714"
+        },
+        {
+          "produkt": "WILTMANN Bio-Fleischkäse oder Bio-Geflügel-Lyoner",
+          "preis": 1.99,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00844266"
+        },
+        {
+          "produkt": "GUTFRIED Hähnchen- oder Putenbrust",
           "preis": 1.79,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01016232"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01132551"
+        },
+        {
+          "produkt": "WILTMANN Salami",
+          "preis": 1.29,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00101667"
+        },
+        {
+          "produkt": "REINERT Chambelle",
+          "preis": 1.69,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00134361"
+        },
+        {
+          "produkt": "WIESBAUER Sonntagsaufschnitt",
+          "preis": 2.79,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00134546"
+        },
+        {
+          "produkt": "AOSTE Stickado Mini-Salamis",
+          "preis": 1.79,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00161109"
+        },
+        {
+          "produkt": "POPP Kartoffelsalat",
+          "preis": 1.89,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01220096"
+        },
+        {
+          "produkt": "Ungar. Hafermastgans",
+          "preis": 7.77,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01091481"
+        },
+        {
+          "produkt": "Poln. Hafermastgans",
+          "preis": 7.77,
+          "card_preis": null,
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01531935"
         }
       ],
       "status": "abgerufen",
-      "anzahl": 2
+      "anzahl": 13
     }
   ]
 }
