@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-24T04:05:29.515732+01:00",
+  "aktualisiert": "2026-12-25T03:56:55.212640+01:00",
   "filialen": [
     {
       "markt": "Lidl",
@@ -18,38 +18,14 @@
       "url": "https://filiale.kaufland.de/service/filiale/steinheim-an-der-murr-2560.html",
       "angebote": [
         {
-          "produkt": "HERTA Finesse Aufschnitt",
-          "preis": 1.19,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=00965795"
-        },
-        {
-          "produkt": "HENGLEIN Gnocchi",
-          "preis": 1.89,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01219521"
-        },
-        {
-          "produkt": "INNOCENT Mischsaft oder Plus",
-          "preis": 2.69,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01431067"
-        },
-        {
-          "produkt": "YOUCOOK Fertiggericht",
-          "preis": 3.0,
-          "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01187000"
-        },
-        {
-          "produkt": "LANGNESE Cremissimo",
+          "produkt": "Marokk. Miniromatomaten",
           "preis": 1.49,
           "card_preis": null,
-          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=20694294"
+          "quelle": "/angebote/uebersicht.html?kloffer-category=135_Foodknueller&kloffer-articleID=01170541"
         }
       ],
       "status": "abgerufen",
-      "anzahl": 5
+      "anzahl": 1
     }
   ]
 }
